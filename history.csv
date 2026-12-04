@@ -45121,3 +45121,262 @@ date,pet_name,variant,value
 2026-12-02,Violet Friend,M_FR,2.4
 2026-12-02,Violet Friend,M_NP,0.9
 2026-12-02,Violet Friend,M_R,1.65
+2026-12-04,African Wild Dog,M_NP,2168
+2026-12-04,African Wild Dog,N_F,629
+2026-12-04,African Wild Dog,N_FR,630
+2026-12-04,African Wild Dog,N_NP,640
+2026-12-04,African Wild Dog,N_R,629
+2026-12-04,African Wild Dog,Regular_F,175.9
+2026-12-04,African Wild Dog,Regular_FR,177
+2026-12-04,African Wild Dog,Regular_NP,175
+2026-12-04,Amethyst Penguin,M_F,2008.9
+2026-12-04,Amethyst Penguin,M_FR,2010
+2026-12-04,Amethyst Penguin,M_NP,2007
+2026-12-04,Amethyst Penguin,M_R,2008
+2026-12-04,Amethyst Penguin,N_F,489
+2026-12-04,Amethyst Penguin,N_FR,490
+2026-12-04,Amethyst Penguin,N_NP,488
+2026-12-04,Amethyst Penguin,N_R,489
+2026-12-04,Amethyst Penguin,Regular_F,119
+2026-12-04,Amethyst Penguin,Regular_FR,120
+2026-12-04,Amethyst Penguin,Regular_NP,118
+2026-12-04,Arctic Reindeer,M_F,385
+2026-12-04,Arctic Reindeer,M_FR,375
+2026-12-04,Arctic Reindeer,M_NP,604.8
+2026-12-04,Arctic Reindeer,M_R,385
+2026-12-04,Arctic Reindeer,N_F,115
+2026-12-04,Arctic Reindeer,N_FR,115
+2026-12-04,Arctic Reindeer,N_NP,144
+2026-12-04,Arctic Reindeer,N_R,115
+2026-12-04,Arctic Reindeer,Regular_F,56.85
+2026-12-04,Arctic Reindeer,Regular_FR,58
+2026-12-04,Arctic Reindeer,Regular_NP,58.5
+2026-12-04,Balloon Unicorn,M_NP,2353
+2026-12-04,Balloon Unicorn,N_F,689
+2026-12-04,Balloon Unicorn,N_FR,690
+2026-12-04,Balloon Unicorn,N_NP,695
+2026-12-04,Balloon Unicorn,N_R,689
+2026-12-04,Balloon Unicorn,Regular_F,203.85
+2026-12-04,Balloon Unicorn,Regular_FR,205
+2026-12-04,Balloon Unicorn,Regular_NP,203
+2026-12-04,Chocolate Chip Bat Dragon,M_F,458.9
+2026-12-04,Chocolate Chip Bat Dragon,M_FR,460
+2026-12-04,Chocolate Chip Bat Dragon,M_NP,473
+2026-12-04,Chocolate Chip Bat Dragon,M_R,458
+2026-12-04,Chocolate Chip Bat Dragon,N_F,114
+2026-12-04,Chocolate Chip Bat Dragon,N_FR,115
+2026-12-04,Chocolate Chip Bat Dragon,N_NP,115
+2026-12-04,Chocolate Chip Bat Dragon,N_R,114
+2026-12-04,Chocolate Chip Bat Dragon,Regular_F,39.35
+2026-12-04,Chocolate Chip Bat Dragon,Regular_FR,40.5
+2026-12-04,Chocolate Chip Bat Dragon,Regular_NP,38.5
+2026-12-04,Christmas Pudding Pup,M_F,100.9
+2026-12-04,Christmas Pudding Pup,M_FR,102
+2026-12-04,Christmas Pudding Pup,M_NP,99
+2026-12-04,Christmas Pudding Pup,M_R,100
+2026-12-04,Christmas Pudding Pup,N_F,24
+2026-12-04,Christmas Pudding Pup,N_FR,25
+2026-12-04,Christmas Pudding Pup,N_NP,23
+2026-12-04,Christmas Pudding Pup,N_R,24
+2026-12-04,Christmas Pudding Pup,Regular_F,5.85
+2026-12-04,Christmas Pudding Pup,Regular_FR,6.25
+2026-12-04,Christmas Pudding Pup,Regular_NP,5.5
+2026-12-04,Cryptid,M_F,1048.9
+2026-12-04,Cryptid,M_FR,1050
+2026-12-04,Cryptid,M_NP,1091
+2026-12-04,Cryptid,M_R,1048
+2026-12-04,Cryptid,N_F,289
+2026-12-04,Cryptid,N_FR,290
+2026-12-04,Cryptid,N_NP,288
+2026-12-04,Cryptid,N_R,289
+2026-12-04,Cryptid,Regular_F,122.85
+2026-12-04,Cryptid,Regular_FR,124
+2026-12-04,Cryptid,Regular_NP,122
+2026-12-04,Dalmatian,M_F,728
+2026-12-04,Dalmatian,M_FR,720
+2026-12-04,Dalmatian,M_NP,793.5
+2026-12-04,Dalmatian,M_R,728
+2026-12-04,Dalmatian,N_F,187.5
+2026-12-04,Dalmatian,N_FR,188
+2026-12-04,Dalmatian,N_NP,198
+2026-12-04,Dalmatian,N_R,187.5
+2026-12-04,Dalmatian,Regular_F,73.9
+2026-12-04,Dalmatian,Regular_FR,75
+2026-12-04,Dalmatian,Regular_NP,73.5
+2026-12-04,Fallow Deer,M_F,98.9
+2026-12-04,Fallow Deer,M_FR,100
+2026-12-04,Fallow Deer,M_NP,97
+2026-12-04,Fallow Deer,M_R,98
+2026-12-04,Fallow Deer,N_F,23.2
+2026-12-04,Fallow Deer,N_FR,24
+2026-12-04,Fallow Deer,N_NP,22.25
+2026-12-04,Fallow Deer,N_R,23.2
+2026-12-04,Fallow Deer,Regular_F,5.6
+2026-12-04,Fallow Deer,Regular_FR,6
+2026-12-04,Fallow Deer,Regular_NP,5.25
+2026-12-04,Frost Unicorn,M_F,266.9
+2026-12-04,Frost Unicorn,M_FR,268
+2026-12-04,Frost Unicorn,M_NP,273
+2026-12-04,Frost Unicorn,M_R,266
+2026-12-04,Frost Unicorn,N_F,67
+2026-12-04,Frost Unicorn,N_FR,68
+2026-12-04,Frost Unicorn,N_NP,66
+2026-12-04,Frost Unicorn,N_R,67
+2026-12-04,Frostbite Bear,M_F,274.9
+2026-12-04,Frostbite Bear,M_FR,276
+2026-12-04,Frostbite Bear,M_NP,273
+2026-12-04,Frostbite Bear,M_R,274
+2026-12-04,Frostbite Bear,N_F,69
+2026-12-04,Frostbite Bear,N_FR,70
+2026-12-04,Frostbite Bear,N_NP,68
+2026-12-04,Frostbite Bear,N_R,69
+2026-12-04,Frostbite Bear,Regular_F,18.45
+2026-12-04,Frostbite Bear,Regular_FR,19
+2026-12-04,Frostbite Bear,Regular_NP,18
+2026-12-04,Hedgehog,M_F,980
+2026-12-04,Hedgehog,M_FR,970
+2026-12-04,Hedgehog,M_NP,1063.5
+2026-12-04,Hedgehog,M_R,980
+2026-12-04,Hedgehog,N_F,252
+2026-12-04,Hedgehog,N_FR,251
+2026-12-04,Hedgehog,N_NP,263
+2026-12-04,Hedgehog,N_R,252
+2026-12-04,Hedgehog,Regular_F,93.9
+2026-12-04,Hedgehog,Regular_FR,95
+2026-12-04,Hedgehog,Regular_NP,93.5
+2026-12-04,Hot Doggo,M_F,442.9
+2026-12-04,Hot Doggo,M_FR,444
+2026-12-04,Hot Doggo,M_NP,451
+2026-12-04,Hot Doggo,M_R,442
+2026-12-04,Ice Golem,M_F,44.9
+2026-12-04,Ice Golem,M_FR,46
+2026-12-04,Ice Golem,M_NP,43
+2026-12-04,Ice Golem,M_R,44
+2026-12-04,Ice Golem,N_F,10.2
+2026-12-04,Ice Golem,N_FR,11
+2026-12-04,Ice Golem,N_NP,9.25
+2026-12-04,Ice Golem,N_R,10.2
+2026-12-04,Ice Golem,Regular_F,2.3
+2026-12-04,Ice Golem,Regular_FR,2.7
+2026-12-04,Ice Golem,Regular_NP,2
+2026-12-04,Mermicorn,Regular_F,29.45
+2026-12-04,Mermicorn,Regular_FR,30
+2026-12-04,Mermicorn,Regular_NP,29
+2026-12-04,Naughty Mistletroll,M_F,40.9
+2026-12-04,Naughty Mistletroll,M_FR,42
+2026-12-04,Naughty Mistletroll,M_NP,39
+2026-12-04,Naughty Mistletroll,M_R,40
+2026-12-04,Naughty Mistletroll,N_F,9.2
+2026-12-04,Naughty Mistletroll,N_FR,10
+2026-12-04,Naughty Mistletroll,N_NP,8.25
+2026-12-04,Naughty Mistletroll,N_R,9.2
+2026-12-04,Naughty Mistletroll,Regular_F,2.1
+2026-12-04,Naughty Mistletroll,Regular_FR,2.5
+2026-12-04,Naughty Mistletroll,Regular_NP,1.75
+2026-12-04,Orchid Butterfly,N_F,424
+2026-12-04,Orchid Butterfly,N_FR,425
+2026-12-04,Orchid Butterfly,N_NP,433
+2026-12-04,Orchid Butterfly,N_R,424
+2026-12-04,Orchid Butterfly,Regular_F,108.85
+2026-12-04,Orchid Butterfly,Regular_FR,110
+2026-12-04,Orchid Butterfly,Regular_NP,108
+2026-12-04,Owlbear,M_F,102.9
+2026-12-04,Owlbear,M_FR,104
+2026-12-04,Owlbear,M_NP,101
+2026-12-04,Owlbear,M_R,102
+2026-12-04,Owlbear,N_F,24
+2026-12-04,Owlbear,N_FR,25
+2026-12-04,Owlbear,N_NP,23
+2026-12-04,Owlbear,N_R,24
+2026-12-04,Owlbear,Regular_F,5.85
+2026-12-04,Owlbear,Regular_FR,6.25
+2026-12-04,Owlbear,Regular_NP,5.5
+2026-12-04,Peppermint Penguin,M_F,463.9
+2026-12-04,Peppermint Penguin,M_FR,465
+2026-12-04,Peppermint Penguin,M_NP,480
+2026-12-04,Peppermint Penguin,M_R,463
+2026-12-04,Peppermint Penguin,N_F,139
+2026-12-04,Peppermint Penguin,N_FR,140
+2026-12-04,Peppermint Penguin,N_NP,138
+2026-12-04,Peppermint Penguin,N_R,139
+2026-12-04,Puffin,M_F,94.9
+2026-12-04,Puffin,M_FR,96
+2026-12-04,Puffin,M_NP,96
+2026-12-04,Puffin,M_R,94
+2026-12-04,Puffin,N_F,22
+2026-12-04,Puffin,N_FR,23
+2026-12-04,Puffin,N_NP,21
+2026-12-04,Puffin,N_R,22
+2026-12-04,Puffin,Regular_F,5.35
+2026-12-04,Puffin,Regular_FR,5.75
+2026-12-04,Puffin,Regular_NP,5
+2026-12-04,Queen Bee,M_F,44.9
+2026-12-04,Queen Bee,M_FR,46
+2026-12-04,Queen Bee,M_NP,43
+2026-12-04,Queen Bee,M_R,44
+2026-12-04,Queen Bee,N_F,10.2
+2026-12-04,Queen Bee,N_FR,11
+2026-12-04,Queen Bee,N_NP,9.25
+2026-12-04,Queen Bee,N_R,10.2
+2026-12-04,Queen Bee,Regular_F,2.3
+2026-12-04,Queen Bee,Regular_FR,2.7
+2026-12-04,Queen Bee,Regular_NP,2
+2026-12-04,Rainbow Maker,Regular_NP,74.5
+2026-12-04,Royal Mistletroll,M_F,350.9
+2026-12-04,Royal Mistletroll,M_FR,352
+2026-12-04,Royal Mistletroll,M_NP,357
+2026-12-04,Royal Mistletroll,M_R,350
+2026-12-04,Royal Mistletroll,N_F,86
+2026-12-04,Royal Mistletroll,N_FR,87
+2026-12-04,Royal Mistletroll,N_NP,85
+2026-12-04,Royal Mistletroll,N_R,86
+2026-12-04,Royal Mistletroll,Regular_F,21.45
+2026-12-04,Royal Mistletroll,Regular_FR,22
+2026-12-04,Royal Mistletroll,Regular_NP,21
+2026-12-04,Strawberry Shortcake Bat Dragon,M_F,393.9
+2026-12-04,Strawberry Shortcake Bat Dragon,M_FR,395
+2026-12-04,Strawberry Shortcake Bat Dragon,M_NP,408
+2026-12-04,Strawberry Shortcake Bat Dragon,M_R,393
+2026-12-04,Strawberry Shortcake Bat Dragon,N_F,99
+2026-12-04,Strawberry Shortcake Bat Dragon,N_FR,100
+2026-12-04,Strawberry Shortcake Bat Dragon,N_NP,100
+2026-12-04,Strawberry Shortcake Bat Dragon,N_R,99
+2026-12-04,Strawberry Shortcake Bat Dragon,Regular_F,40.85
+2026-12-04,Strawberry Shortcake Bat Dragon,Regular_FR,42
+2026-12-04,Strawberry Shortcake Bat Dragon,Regular_NP,40
+2026-12-04,Strawberry Tortle,M_F,434.9
+2026-12-04,Strawberry Tortle,M_FR,436
+2026-12-04,Strawberry Tortle,M_NP,433
+2026-12-04,Strawberry Tortle,M_R,434
+2026-12-04,Strawberry Tortle,N_F,106
+2026-12-04,Strawberry Tortle,N_FR,107
+2026-12-04,Strawberry Tortle,N_NP,105
+2026-12-04,Strawberry Tortle,N_R,106
+2026-12-04,Strawberry Tortle,Regular_F,25.95
+2026-12-04,Strawberry Tortle,Regular_FR,26.5
+2026-12-04,Strawberry Tortle,Regular_NP,25.5
+2026-12-04,Tió De Nadal,M_F,232.9
+2026-12-04,Tió De Nadal,M_FR,234
+2026-12-04,Tió De Nadal,M_NP,239
+2026-12-04,Tió De Nadal,M_R,232
+2026-12-04,Tió De Nadal,N_F,57
+2026-12-04,Tió De Nadal,N_FR,58
+2026-12-04,Tió De Nadal,N_NP,56
+2026-12-04,Tió De Nadal,N_R,57
+2026-12-04,Tió De Nadal,Regular_F,13.95
+2026-12-04,Tió De Nadal,Regular_FR,14.5
+2026-12-04,Tió De Nadal,Regular_NP,13.5
+2026-12-04,Tortoiseshell Guinea Pig,M_F,240.9
+2026-12-04,Tortoiseshell Guinea Pig,M_FR,242
+2026-12-04,Tortoiseshell Guinea Pig,M_NP,239
+2026-12-04,Tortoiseshell Guinea Pig,M_R,240
+2026-12-04,Tortoiseshell Guinea Pig,N_F,59
+2026-12-04,Tortoiseshell Guinea Pig,N_FR,60
+2026-12-04,Tortoiseshell Guinea Pig,N_NP,58
+2026-12-04,Tortoiseshell Guinea Pig,N_R,59
+2026-12-04,Tortoiseshell Guinea Pig,Regular_F,14.45
+2026-12-04,Tortoiseshell Guinea Pig,Regular_FR,15
+2026-12-04,Tortoiseshell Guinea Pig,Regular_NP,14
+2026-12-04,Werewolf,Regular_F,21.45
+2026-12-04,Werewolf,Regular_FR,22
+2026-12-04,Werewolf,Regular_NP,21

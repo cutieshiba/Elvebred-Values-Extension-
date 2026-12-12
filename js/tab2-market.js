@@ -21,10 +21,25 @@ function computeMarketTrends() {
     return;
   }
 
+  // Find the latest date in records and set a 7-day cutoff
+  var latestTimestamp = 0;
+  dataRecords.forEach(function(r) {
+    if (r.date) {
+      var t = new Date(r.date).getTime();
+      if (!isNaN(t) && t > latestTimestamp) {
+        latestTimestamp = t;
+      }
+    }
+  });
+  var sevenDaysAgo = latestTimestamp - (7 * 24 * 60 * 60 * 1000);
+
   var petGroupMap = {};
 
   dataRecords.forEach(function(r) {
-    if (!r.name || !r.combo || r.val === undefined) return;
+    if (!r.name || !r.combo || r.val === undefined || !r.date) return;
+    var recordTime = new Date(r.date).getTime();
+    if (isNaN(recordTime) || recordTime < sevenDaysAgo) return;
+
     var key = `${r.name} (${r.combo})`;
     if (!petGroupMap[key]) petGroupMap[key] = [];
     petGroupMap[key].push(r);
@@ -142,7 +157,7 @@ function loadMoreLosers() {
   renderGainersAndLosers();
 }
 
-// 3. Render Version History (FR, NFR, MFR)
+// 3. Render Version History (FR, NFR, MFR) Grouped by Month
 function renderUpdateHistory() {
   var dataRecords = getRawRecords();
   var historyList = document.getElementById("updateHistoryList");
@@ -164,8 +179,23 @@ function renderUpdateHistory() {
   }
 
   var targetCombos = ['Regular_FR', 'N_FR', 'M_FR'];
+  var monthGroups = {};
+  var monthOrder = [];
 
-  historyList.innerHTML = dates.map(function(dateStr, idx) {
+  dates.forEach(function(dateStr, idx) {
+    var dObj = new Date(dateStr);
+    var monthKey = !isNaN(dObj.getTime())
+      ? dObj.getFullYear() + "-" + String(dObj.getMonth() + 1).padStart(2, "0")
+      : String(dateStr).slice(0, 7);
+
+    if (!monthGroups[monthKey]) {
+      var monthLabel = !isNaN(dObj.getTime())
+        ? dObj.toLocaleString('en-US', { month: 'long', year: 'numeric' })
+        : monthKey;
+      monthGroups[monthKey] = { label: monthLabel, items: [] };
+      monthOrder.push(monthKey);
+    }
+
     var dateRecords = dataRecords.filter(function(r) { return r.date === dateStr; });
     var prevDateIndex = dates.indexOf(dateStr) + 1;
     var prevDateStr = dates[prevDateIndex] || null;
@@ -215,7 +245,7 @@ function renderUpdateHistory() {
         `;
       }).join("");
 
-    return `
+    var dateRowHTML = `
       <div class="border-b border-slate-800/80 last:border-0 py-2">
         <button onclick="toggleDateExpand('${idx}')" class="w-full flex items-center justify-between text-left focus:outline-none group">
           <span class="text-slate-200 font-bold group-hover:text-brand-400 transition text-sm">
@@ -231,7 +261,43 @@ function renderUpdateHistory() {
         </div>
       </div>
     `;
+
+    monthGroups[monthKey].items.push(dateRowHTML);
+  });
+
+  historyList.innerHTML = monthOrder.map(function(mKey, mIdx) {
+    var group = monthGroups[mKey];
+    var isFirstMonth = mIdx === 0;
+    return `
+      <div class="mb-3 bg-slate-900/40 rounded-lg border border-slate-800 overflow-hidden">
+        <button onclick="toggleMonthExpand('${mIdx}')" class="w-full flex items-center justify-between px-3 py-2.5 bg-slate-800/60 hover:bg-slate-800 text-left transition focus:outline-none">
+          <span class="text-white font-bold text-sm">🗂️ ${group.label}</span>
+          <div class="flex items-center gap-2">
+            <span class="text-slate-300 text-[11px] bg-slate-900 px-2 py-0.5 rounded border border-slate-700">${group.items.length} snapshots</span>
+            <span id="monthExpandIcon-${mIdx}" class="text-brand-400 text-xs font-bold">${isFirstMonth ? '▲ Collapse' : '▼ Expand'}</span>
+          </div>
+        </button>
+        <div id="monthDetails-${mIdx}" class="${isFirstMonth ? '' : 'hidden'} px-3 py-1">
+          ${group.items.join("")}
+        </div>
+      </div>
+    `;
   }).join("");
+}
+
+function toggleMonthExpand(mIdx) {
+  var details = document.getElementById(`monthDetails-${mIdx}`);
+  var icon = document.getElementById(`monthExpandIcon-${mIdx}`);
+
+  if (details) {
+    if (details.classList.contains('hidden')) {
+      details.classList.remove('hidden');
+      if (icon) icon.innerText = "▲ Collapse";
+    } else {
+      details.classList.add('hidden');
+      if (icon) icon.innerText = "▼ Expand";
+    }
+  }
 }
 
 function toggleDateExpand(idx) {

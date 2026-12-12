@@ -33,10 +33,13 @@ function computeMarketTrends() {
   });
   var sevenDaysAgo = latestTimestamp - (7 * 24 * 60 * 60 * 1000);
 
+  var targetCombos = ['Regular_FR', 'N_FR', 'M_FR'];
   var petGroupMap = {};
 
   dataRecords.forEach(function(r) {
     if (!r.name || !r.combo || r.val === undefined || !r.date) return;
+    if (targetCombos.indexOf(r.combo) === -1) return;
+
     var recordTime = new Date(r.date).getTime();
     if (isNaN(recordTime) || recordTime < sevenDaysAgo) return;
 

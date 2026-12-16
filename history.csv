@@ -50065,3 +50065,235 @@ date,pet_name,variant,value
 2026-12-15,Werewolf,Regular_F,17
 2026-12-15,Werewolf,Regular_FR,18
 2026-12-15,Werewolf,Regular_NP,16.5
+2026-12-16,African Wild Dog,M_NP,2029
+2026-12-16,African Wild Dog,Regular_F,158.9
+2026-12-16,African Wild Dog,Regular_FR,160
+2026-12-16,African Wild Dog,Regular_NP,158
+2026-12-16,Alpaca,Regular_F,46.4
+2026-12-16,Alpaca,Regular_FR,47.5
+2026-12-16,Alpaca,Regular_NP,45.5
+2026-12-16,Ballet Swan,M_F,80.9
+2026-12-16,Ballet Swan,M_FR,82
+2026-12-16,Ballet Swan,M_NP,79
+2026-12-16,Ballet Swan,M_R,80
+2026-12-16,Ballet Swan,N_F,19.2
+2026-12-16,Ballet Swan,N_FR,20
+2026-12-16,Ballet Swan,N_NP,18.25
+2026-12-16,Ballet Swan,N_R,19.2
+2026-12-16,Ballet Swan,Regular_F,4.6
+2026-12-16,Ballet Swan,Regular_FR,5
+2026-12-16,Ballet Swan,Regular_NP,4.25
+2026-12-16,Balloon Unicorn,M_NP,2253
+2026-12-16,Balloon Unicorn,Regular_F,173.85
+2026-12-16,Balloon Unicorn,Regular_FR,175
+2026-12-16,Balloon Unicorn,Regular_NP,173
+2026-12-16,Blazing Lion,M_NP,2063
+2026-12-16,Blazing Lion,N_F,469
+2026-12-16,Blazing Lion,N_FR,470
+2026-12-16,Blazing Lion,N_NP,478
+2026-12-16,Blazing Lion,N_R,469
+2026-12-16,Blazing Lion,Regular_F,120.85
+2026-12-16,Blazing Lion,Regular_FR,122
+2026-12-16,Blazing Lion,Regular_NP,123
+2026-12-16,Cabbit,Regular_F,44.9
+2026-12-16,Cabbit,Regular_FR,46
+2026-12-16,Cabbit,Regular_NP,44
+2026-12-16,Chocolate Chip Bat Dragon,M_F,438.9
+2026-12-16,Chocolate Chip Bat Dragon,M_FR,440
+2026-12-16,Chocolate Chip Bat Dragon,M_NP,453
+2026-12-16,Chocolate Chip Bat Dragon,M_R,438
+2026-12-16,Chocolate Chip Bat Dragon,N_F,113
+2026-12-16,Chocolate Chip Bat Dragon,N_FR,114
+2026-12-16,Chocolate Chip Bat Dragon,N_NP,114
+2026-12-16,Chocolate Chip Bat Dragon,N_R,113
+2026-12-16,Chocolate Chip Bat Dragon,Regular_F,38.85
+2026-12-16,Chocolate Chip Bat Dragon,Regular_FR,40
+2026-12-16,Chocolate Chip Bat Dragon,Regular_NP,38
+2026-12-16,Ezo Flying Squirrel,M_F,2.25
+2026-12-16,Ezo Flying Squirrel,M_FR,3
+2026-12-16,Ezo Flying Squirrel,M_NP,1.5
+2026-12-16,Ezo Flying Squirrel,M_R,2.25
+2026-12-16,Ezo Flying Squirrel,N_F,0.63
+2026-12-16,Ezo Flying Squirrel,N_FR,0.9
+2026-12-16,Ezo Flying Squirrel,N_NP,0.35
+2026-12-16,Ezo Flying Squirrel,N_R,0.63
+2026-12-16,Ezo Flying Squirrel,Regular_F,0.26
+2026-12-16,Ezo Flying Squirrel,Regular_FR,0.51
+2026-12-16,Ezo Flying Squirrel,Regular_NP,0.06
+2026-12-16,Frost Dragon Backpack,Regular_NP,110
+2026-12-16,Frost Dragon Collar,Regular_NP,77
+2026-12-16,Frost Dragon Headband,Regular_NP,50
+2026-12-16,Frost Unicorn,M_F,172.9
+2026-12-16,Frost Unicorn,M_FR,174
+2026-12-16,Frost Unicorn,M_NP,179
+2026-12-16,Frost Unicorn,M_R,172
+2026-12-16,Frost Unicorn,N_F,43
+2026-12-16,Frost Unicorn,N_FR,44
+2026-12-16,Frost Unicorn,N_NP,42
+2026-12-16,Frost Unicorn,N_R,43
+2026-12-16,Giant Panda,M_NP,2799
+2026-12-16,Giant Panda,N_F,697
+2026-12-16,Giant Panda,N_FR,698
+2026-12-16,Giant Panda,N_NP,703
+2026-12-16,Giant Panda,N_R,697
+2026-12-16,Giant Panda,Regular_F,176.85
+2026-12-16,Giant Panda,Regular_FR,178
+2026-12-16,Giant Panda,Regular_NP,177
+2026-12-16,Goose,Regular_F,50.9
+2026-12-16,Goose,Regular_FR,52
+2026-12-16,Goose,Regular_NP,50
+2026-12-16,Grim Dragon,M_F,204.9
+2026-12-16,Grim Dragon,M_FR,206
+2026-12-16,Grim Dragon,M_NP,214
+2026-12-16,Grim Dragon,M_R,204
+2026-12-16,Grim Dragon,N_F,50
+2026-12-16,Grim Dragon,N_FR,51
+2026-12-16,Grim Dragon,N_NP,49
+2026-12-16,Grim Dragon,N_R,50
+2026-12-16,Grim Dragon,Regular_F,18.5
+2026-12-16,Grim Dragon,Regular_FR,19.5
+2026-12-16,Grim Dragon,Regular_NP,18
+2026-12-16,Gumball Caterpillar,M_F,3.43
+2026-12-16,Gumball Caterpillar,M_FR,4.25
+2026-12-16,Gumball Caterpillar,M_NP,2.6
+2026-12-16,Gumball Caterpillar,M_R,3.43
+2026-12-16,Gumball Caterpillar,N_F,0.88
+2026-12-16,Gumball Caterpillar,N_FR,1.15
+2026-12-16,Gumball Caterpillar,N_NP,0.6
+2026-12-16,Gumball Caterpillar,N_R,0.88
+2026-12-16,Haetae,M_F,1698.9
+2026-12-16,Haetae,M_FR,1700
+2026-12-16,Haetae,M_NP,1748
+2026-12-16,Haetae,M_R,1698
+2026-12-16,Haetae,N_F,464
+2026-12-16,Haetae,N_FR,465
+2026-12-16,Haetae,N_NP,470
+2026-12-16,Haetae,N_R,464
+2026-12-16,Haetae,Regular_F,144.85
+2026-12-16,Haetae,Regular_FR,146
+2026-12-16,Haetae,Regular_NP,145
+2026-12-16,Jekyll Hydra,M_F,453.9
+2026-12-16,Jekyll Hydra,M_FR,455
+2026-12-16,Jekyll Hydra,M_NP,485
+2026-12-16,Jekyll Hydra,M_R,453
+2026-12-16,Jekyll Hydra,N_F,111
+2026-12-16,Jekyll Hydra,N_FR,112
+2026-12-16,Jekyll Hydra,N_NP,110
+2026-12-16,Jekyll Hydra,N_R,111
+2026-12-16,Jekyll Hydra,Regular_F,30
+2026-12-16,Jekyll Hydra,Regular_FR,31
+2026-12-16,Jekyll Hydra,Regular_NP,29.5
+2026-12-16,Mermicorn,Regular_F,32.5
+2026-12-16,Mermicorn,Regular_FR,33.5
+2026-12-16,Mermicorn,Regular_NP,32
+2026-12-16,Mini Pig,Regular_F,56.9
+2026-12-16,Mini Pig,Regular_FR,58
+2026-12-16,Mini Pig,Regular_NP,56
+2026-12-16,Monkey King,M_F,562
+2026-12-16,Monkey King,M_FR,512
+2026-12-16,Monkey King,M_NP,1163
+2026-12-16,Monkey King,M_R,537
+2026-12-16,Monkey King,N_F,136
+2026-12-16,Monkey King,N_FR,128
+2026-12-16,Monkey King,N_NP,277
+2026-12-16,Monkey King,N_R,128
+2026-12-16,Monkey King,Regular_F,34.25
+2026-12-16,Monkey King,Regular_FR,33.5
+2026-12-16,Monkey King,Regular_NP,66
+2026-12-16,Orchid Butterfly,M_F,1678.9
+2026-12-16,Orchid Butterfly,M_FR,1680
+2026-12-16,Orchid Butterfly,M_NP,1730
+2026-12-16,Orchid Butterfly,M_R,1678
+2026-12-16,Orchid Butterfly,N_F,417
+2026-12-16,Orchid Butterfly,N_FR,418
+2026-12-16,Orchid Butterfly,N_NP,426
+2026-12-16,Orchid Butterfly,N_R,417
+2026-12-16,Orchid Butterfly,Regular_F,106.85
+2026-12-16,Orchid Butterfly,Regular_FR,108
+2026-12-16,Orchid Butterfly,Regular_NP,106
+2026-12-16,Peppermint Penguin,Regular_F,39.4
+2026-12-16,Peppermint Penguin,Regular_FR,40.5
+2026-12-16,Peppermint Penguin,Regular_NP,38.5
+2026-12-16,Rainbow Maker,Regular_NP,86
+2026-12-16,Reindeer Dragon,M_F,6.65
+2026-12-16,Reindeer Dragon,M_FR,7.75
+2026-12-16,Reindeer Dragon,M_NP,4.75
+2026-12-16,Reindeer Dragon,M_R,5.75
+2026-12-16,Reindeer Dragon,N_F,1.2
+2026-12-16,Reindeer Dragon,N_FR,2
+2026-12-16,Reindeer Dragon,N_NP,0.9
+2026-12-16,Reindeer Dragon,N_R,1.2
+2026-12-16,Reindeer Dragon,Regular_F,0.5
+2026-12-16,Reindeer Dragon,Regular_FR,0.9
+2026-12-16,Reindeer Dragon,Regular_NP,0.2
+2026-12-16,Ring-Tailed Lemur,M_F,98.9
+2026-12-16,Ring-Tailed Lemur,M_FR,100
+2026-12-16,Ring-Tailed Lemur,M_NP,97
+2026-12-16,Ring-Tailed Lemur,M_R,98
+2026-12-16,Ring-Tailed Lemur,N_F,23.25
+2026-12-16,Ring-Tailed Lemur,N_FR,24
+2026-12-16,Ring-Tailed Lemur,N_NP,22.5
+2026-12-16,Ring-Tailed Lemur,N_R,23.25
+2026-12-16,Ring-Tailed Lemur,Regular_F,5.6
+2026-12-16,Ring-Tailed Lemur,Regular_FR,6
+2026-12-16,Ring-Tailed Lemur,Regular_NP,5.25
+2026-12-16,Royal Mistletroll,M_F,208.9
+2026-12-16,Royal Mistletroll,M_FR,210
+2026-12-16,Royal Mistletroll,M_NP,215
+2026-12-16,Royal Mistletroll,M_R,208
+2026-12-16,Royal Mistletroll,N_F,51
+2026-12-16,Royal Mistletroll,N_FR,52
+2026-12-16,Royal Mistletroll,N_NP,50
+2026-12-16,Royal Mistletroll,N_R,51
+2026-12-16,Strawberry Hatchlings,M_F,188.9
+2026-12-16,Strawberry Hatchlings,M_FR,190
+2026-12-16,Strawberry Hatchlings,M_NP,187
+2026-12-16,Strawberry Hatchlings,M_R,188
+2026-12-16,Strawberry Hatchlings,N_F,45
+2026-12-16,Strawberry Hatchlings,N_FR,46
+2026-12-16,Strawberry Hatchlings,N_NP,44
+2026-12-16,Strawberry Hatchlings,N_R,45
+2026-12-16,Strawberry Shortcake Bat Dragon,M_F,383.9
+2026-12-16,Strawberry Shortcake Bat Dragon,M_FR,385
+2026-12-16,Strawberry Shortcake Bat Dragon,M_NP,398
+2026-12-16,Strawberry Shortcake Bat Dragon,M_R,383
+2026-12-16,Strawberry Shortcake Bat Dragon,N_F,114
+2026-12-16,Strawberry Shortcake Bat Dragon,N_FR,115
+2026-12-16,Strawberry Shortcake Bat Dragon,N_NP,115
+2026-12-16,Strawberry Shortcake Bat Dragon,N_R,114
+2026-12-16,Strawberry Shortcake Bat Dragon,Regular_F,42.85
+2026-12-16,Strawberry Shortcake Bat Dragon,Regular_FR,44
+2026-12-16,Strawberry Shortcake Bat Dragon,Regular_NP,42
+2026-12-16,Sugar Glider,Regular_F,37.5
+2026-12-16,Sugar Glider,Regular_FR,38.5
+2026-12-16,Sugar Glider,Regular_NP,37
+2026-12-16,Tió De Nadal,M_F,174.9
+2026-12-16,Tió De Nadal,M_FR,176
+2026-12-16,Tió De Nadal,M_NP,181
+2026-12-16,Tió De Nadal,M_R,174
+2026-12-16,Tió De Nadal,N_F,42
+2026-12-16,Tió De Nadal,N_FR,43
+2026-12-16,Tió De Nadal,N_NP,41
+2026-12-16,Tió De Nadal,N_R,42
+2026-12-16,Undead Jousting Horse,M_F,478.9
+2026-12-16,Undead Jousting Horse,M_FR,480
+2026-12-16,Undead Jousting Horse,M_NP,510
+2026-12-16,Undead Jousting Horse,M_R,478
+2026-12-16,Undead Jousting Horse,N_F,119
+2026-12-16,Undead Jousting Horse,N_FR,120
+2026-12-16,Undead Jousting Horse,N_NP,118
+2026-12-16,Undead Jousting Horse,N_R,119
+2026-12-16,Undead Jousting Horse,Regular_F,33
+2026-12-16,Undead Jousting Horse,Regular_FR,34
+2026-12-16,Undead Jousting Horse,Regular_NP,32.5
+2026-12-16,Werewolf,M_F,184.9
+2026-12-16,Werewolf,M_FR,186
+2026-12-16,Werewolf,M_NP,194
+2026-12-16,Werewolf,M_R,184
+2026-12-16,Werewolf,N_F,47
+2026-12-16,Werewolf,N_FR,48
+2026-12-16,Werewolf,N_NP,46
+2026-12-16,Werewolf,N_R,47
+2026-12-16,Werewolf,Regular_F,16.5
+2026-12-16,Werewolf,Regular_FR,17.5
+2026-12-16,Werewolf,Regular_NP,16
